@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.pocketscanner.ui.home.HomeFragment"
+        android:label="PocketScanner"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_review"
+            app:destination="@id/reviewFragment" />
+        <action
+            android:id="@+id/action_home_to_detail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reviewFragment"
+        android:name="com.pocketscanner.ui.review.ReviewFragment"
+        android:label="Review Scan"
+        tools:layout="@layout/fragment_review">
+        <argument
+            android:name="scanId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_review_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.pocketscanner.ui.detail.DetailFragment"
+        android:label="Scan Detail"
+        tools:layout="@layout/fragment_detail">
+        <argument
+            android:name="scanId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

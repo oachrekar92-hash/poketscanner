@@ -1,0 +1,4 @@
+#Sat Apr 25 00:35:31 EDT 2026
+base.0=/Users/omkarachrekar/Downloads/PocketScanner/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

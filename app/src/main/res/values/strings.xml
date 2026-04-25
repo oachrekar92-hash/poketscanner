@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">PocketScanner</string>
+    <string name="scan_new">New Scan</string>
+    <string name="no_scans">No scans yet.\nTap + to scan your first document.</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share PDF</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="save">Save</string>
+    <string name="download">Download PDF</string>
+    <string name="upload_drive">Upload to Drive</string>
+    <string name="cancel">Cancel</string>
+    <string name="pages">pages</string>
+    <string name="page">page</string>
+    <string name="scan_saved">Scan saved successfully</string>
+    <string name="pdf_exported">PDF exported</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="delete_confirm">Delete this scan?</string>
+    <string name="delete_confirm_msg">This action cannot be undone.</string>
+    <string name="provider_authority">com.pocketscanner.provider</string>
+    <string name="scanning">Scanning…</string>
+    <string name="saving">Saving…</string>
+    <string name="exporting_pdf">Exporting PDF…</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="red_delete">#D32F2F</color>
+    <color name="secondary">#FF6F00</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">PocketScanner</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm">Delete this scan?</string>
+    <string name="delete_confirm_msg">This action cannot be undone.</string>
+    <string name="download">Download PDF</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="exporting_pdf">Exporting PDF…</string>
+    <string name="no_scans">No scans yet.\nTap + to scan your first document.</string>
+    <string name="page">page</string>
+    <string name="pages">pages</string>
+    <string name="pdf_exported">PDF exported</string>
+    <string name="provider_authority">com.pocketscanner.provider</string>
+    <string name="save">Save</string>
+    <string name="saving">Saving…</string>
+    <string name="scan_new">New Scan</string>
+    <string name="scan_saved">Scan saved successfully</string>
+    <string name="scanning">Scanning…</string>
+    <string name="share">Share PDF</string>
+    <string name="upload_drive">Upload to Drive</string>
+    <style name="Theme.PocketScanner" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+    <style name="Theme.PocketScanner.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

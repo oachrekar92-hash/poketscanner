@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.pocketscanner.app-mergeReleaseResources-49:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/omkarachrekar/.gradle/caches/transforms-4/9d38f280376fe66b331e53d0321cc05e/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

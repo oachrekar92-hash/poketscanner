@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-mergeDebugResources-50:/layout/fragment_detail.xml",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-mergeDebugResources-50:/layout/item_scan.xml",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/item_scan.xml"
+    },
+    {
+        "merged": "com.pocketscanner.app-mergeDebugResources-50:/layout/fragment_detail.xml",
+        "source": "com.pocketscanner.app-main-53:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-mergeDebugResources-50:/layout/item_page.xml",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/item_page.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-mergeDebugResources-50:/layout/fragment_review.xml",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/fragment_review.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-mergeDebugResources-50:/layout/activity_main.xml",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-mergeDebugResources-50:/layout/fragment_home.xml",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/fragment_home.xml"
+    }
+]

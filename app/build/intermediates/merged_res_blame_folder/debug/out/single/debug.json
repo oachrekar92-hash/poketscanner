@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/drawable_ic_logo.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/layout_fragment_detail.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/layout_activity_main.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/navigation_nav_graph.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/xml_file_paths.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/xml/file_paths.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/layout_item_scan.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/item_scan.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/menu_menu_detail.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/menu/menu_detail.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/layout_fragment_review.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/fragment_review.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/drawable_ic_back.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/drawable_ic_close.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.pocketscanner.app-merged_res-51:/layout_fragment_detail.xml.flat",
+        "source": "com.pocketscanner.app-main-53:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/layout_fragment_home.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-merged_res-51:/layout_item_page.xml.flat",
+        "source": "/Users/omkarachrekar/.gradle/daemon/8.7/com.pocketscanner.app-main-53:/layout/item_page.xml"
+    }
+]
